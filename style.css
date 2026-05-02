@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 3px;
+}
+h1{
+    margin-bottom: 10px;
+}
+#tela{
+    cursor: crosshair;
+}
+
+.cores{
+    height: 50px;
+    display: flex;
+    width: 800px;
+}
+.preto, .vermelho, .azul, .verde, .roxo, .laranja{
+    flex: 1;
+    display: block;
+    cursor: pointer;
+}
+.cores .preto{
+    background-color: black;
+}
+.cores .vermelho{
+    background-color: red;
+}
+.cores .verde{
+    background-color: green;
+}
+.cores .azul{
+    background-color: blue;
+}
+.cores .roxo{
+    background-color: purple;
+}
+.cores .laranja{
+    background-color: orange;
+}
+.containerButton button{
+    margin-top: 10px;
+    background-color: #555;
+    border: 0;
+    padding: 10px 20px;
+    color: #fff;
+}
+
+.containerButton button:hover{
+    background-color: #222;
+    box-shadow: 3px 3px 3px #222;
+    color: #eee;
+    cursor: pointer;
+}
+
+.active{
+    border: 5px solid #fff;
+}
